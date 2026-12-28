@@ -1,0 +1,4 @@
+interface:
+  display_name: "老陈口播剪辑"
+  short_description: "本地剪辑中文真人口播，转写、精剪、匹配素材并导出带动画的成片"
+  default_prompt: "请用 $laochen-video-editor 剪辑这段中文口播，核对字幕，匹配我提供的素材，导出预览和时间轴。"
